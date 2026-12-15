@@ -55,21 +55,31 @@ streamlit run main.py
 ## Models and Their Hyperparameters
 
 ### Principal Component Analysis
+Principal component analysis compresses data into fewer dimensions. This is useful for a variety of applications, but most notably K-means or Hierarchical clustering. The goal is to identify a structure, reduce noise, or uncover a hidden pattern. 
 
 #### Hyperparameters
+- Included features (which of the columns in the dataset are included in the training data)
+- Scaling
+- Number of Principal Components
 
 #### Metrics and Visualizations
 
 ### K-Means Clustering
+In K-Means clustering, a distance metric is used to create clusters around k centroids. You can then classify the data into k groups based on the clusters, using domain knowledge to infer what the clusters might mean. This allows you to discover hidden or latent structures in unlabeled data.
 
 #### Hyperparameters
+- Scaling
+- Number of Clusters (k)
 
 #### Metrics and Visualizations
 
 ### Hierarchical Clustering
+Hierarchical clustering uncovers multi-leveled structure in unlabeled data. Unlike K-Means, we can consider many different sized/many numbers of clusters with one model. By working from the ground up, you start with individual observations and build the model up to large generalizations and a small number of groups.
 
 #### Hyperparameters
-
+- Linkage method
+- Number of clusters for AgglomerativeClustering
+- 
 #### Metrics and Visualizations
 
 ## References
