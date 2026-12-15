@@ -2,6 +2,7 @@
 Find this app [here!](https://mlunsupervised-jdunn.streamlit.app/)
 
 ## Overview
+This app takes the user through the entire process of tidying a dataset, basic exploratory analysis, and three unsupervised machine learning models. First, the user uploads a dataset or selects one of the two provided options (Mall Customers, Titanic). Then, they clean our null values and encode categorical data if necessary. The three tabs instruct the user on what is necessary for a given model, what may indicate over- or under- fitting, and how to optimize the model. This app uses a combination of statistical metrics and visualizations to create a full picture of what each model is doing, how it performs, and what might improve the model. The options include Principal Component Analysis, K-Means Clustering, and Hierarchical Clustering. The app is sequential, you must complete each model before moving on to the next tab. This builds intuition as to how machine learning models are connected to one another. 
 
 ## How to Run Locally
 First, ensure that the file structure is correct such that the example datasets can be accessed. Your local file structure should remain as follows:
