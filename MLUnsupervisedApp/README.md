@@ -63,6 +63,7 @@ Principal component analysis compresses data into fewer dimensions. This is usef
 - Number of Principal Components
 
 #### Metrics and Visualizations
+![PCA_projection](reference_photos/PCA_projection_income.png)
 
 ### K-Means Clustering
 In K-Means clustering, a distance metric is used to create clusters around k centroids. You can then classify the data into k groups based on the clusters, using domain knowledge to infer what the clusters might mean. This allows you to discover hidden or latent structures in unlabeled data.
