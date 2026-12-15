@@ -73,6 +73,9 @@ streamlit run main.py
 #### Metrics and Visualizations
 
 ## References
-- [https://stats.stackexchange.com/questions/195446/choosing-the-right-linkage-method-for-hierarchical-clustering]
+- https://stats.stackexchange.com/questions/195446/choosing-the-right-linkage-method-for-hierarchical-clustering
+- https://docs.streamlit.io/develop/api-reference/caching-and-state/st.session_state
+- https://docs.streamlit.io/develop/api-reference/caching-and-state/st.cache_data
+- https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html
 
 ## Working Through App with Examples (Video)
