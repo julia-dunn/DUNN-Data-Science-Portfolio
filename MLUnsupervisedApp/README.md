@@ -77,5 +77,6 @@ streamlit run main.py
 - https://docs.streamlit.io/develop/api-reference/caching-and-state/st.session_state
 - https://docs.streamlit.io/develop/api-reference/caching-and-state/st.cache_data
 - https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html
+- https://pandas.pydata.org/docs/reference/api/pandas.api.types.is_numeric_dtype.html
 
 ## Working Through App with Examples (Video)
