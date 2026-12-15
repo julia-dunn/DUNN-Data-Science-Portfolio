@@ -73,5 +73,6 @@ streamlit run main.py
 #### Metrics and Visualizations
 
 ## References
+- [https://stats.stackexchange.com/questions/195446/choosing-the-right-linkage-method-for-hierarchical-clustering]
 
 ## Working Through App with Examples (Video)
