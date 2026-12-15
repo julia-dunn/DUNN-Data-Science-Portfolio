@@ -1,6 +1,6 @@
 # Tidy Data Project: 2008 Olympic Medalists
 
-## Project Overview
+## Overview
 I created this Jupiter Notebook to further develop my skills in tidying data such that it can be analyzed and understood logically. 
 This notebook's pivot tables and visualizations push beyond my first Tidy Data Project (Federal Research and Development Budgets) because the categorical data forces a level of creativity.
 This is a cumulation not only of data tidying principles and methods, but also of how to analyze and visualize neat data represented in dataframes. 
@@ -35,7 +35,7 @@ df_pivot1 = df_olymp_melted_tidy.pivot_table( # create a pivot table with the Sp
 With these pivot tables, and some additional calculations, I generated three visualizations which provide valuable insights into the data. Most notably, how the medal counts are distributed between gold, silver, and bronze medals for both male and female athletes.
 ![Example visualization](medal_counts_sex_rank.png)
 
-## Instructions
+## How to Run Locally
 To run this notebook, you must install and import several dictionaries which are later referred to. These include pandas, seaborn, and matplotlib.
 
 To install:
