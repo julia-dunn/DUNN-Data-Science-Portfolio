@@ -31,6 +31,8 @@ This dataset features over 100,000 songs, each of which have the following featu
 - Time signature
 - Track genre
 
+Dataset linked [here](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset)
+
 ### How to Run Locally: 
 There are a few required libraries for this app in order to run the necessary calculations. They are listed in the requirements file within the portfolio, and include:
 
