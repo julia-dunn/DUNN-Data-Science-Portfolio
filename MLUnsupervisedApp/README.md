@@ -53,6 +53,24 @@ streamlit run main.py
 ```
 ## Models and Their Hyperparameters
 
+### Principal Component Analysis
+
+#### Hyperparameters
+
+#### Metrics and Visualizations
+
+### K-Means Clustering
+
+#### Hyperparameters
+
+#### Metrics and Visualizations
+
+### Hierarchical Clustering
+
+#### Hyperparameters
+
+#### Metrics and Visualizations
+
 ## References
 
 ## Working Through App with Examples (Video)
