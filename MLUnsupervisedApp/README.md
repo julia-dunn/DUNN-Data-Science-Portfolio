@@ -64,6 +64,8 @@ Principal component analysis compresses data into fewer dimensions. This is usef
 
 #### Metrics and Visualizations
 ![PCA_projection](reference_photos/PCA_projection_income.png)
+![PCA_loading_example](reference_photos/PCA_loading_example.png)
+![PCA_variance_explained](reference_photos/PCA_variance_explained.png)
 
 ### K-Means Clustering
 In K-Means clustering, a distance metric is used to create clusters around k centroids. You can then classify the data into k groups based on the clusters, using domain knowledge to infer what the clusters might mean. This allows you to discover hidden or latent structures in unlabeled data.
@@ -73,6 +75,8 @@ In K-Means clustering, a distance metric is used to create clusters around k cen
 - Number of Clusters (k)
 
 #### Metrics and Visualizations
+![kmeans_elbow_sil](reference_photos/kmeans_elbow_sil.png)
+![kmeans_clusters](reference_photos/kmeans_clusters.png)
 
 ### Hierarchical Clustering
 Hierarchical clustering uncovers multi-leveled structure in unlabeled data. Unlike K-Means, we can consider many different sized/many numbers of clusters with one model. By working from the ground up, you start with individual observations and build the model up to large generalizations and a small number of groups.
