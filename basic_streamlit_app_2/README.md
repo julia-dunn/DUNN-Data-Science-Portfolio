@@ -5,7 +5,7 @@
 
 ## [Click here to view app](https://dunnspotifydataanalysis.streamlit.app/)
 
-### Project Overview 
+### Overview 
 Use this app to learn about a huge variety of songs on spotify. Ask questions like 'What genre is the most dancable?' and 'What is the relationship between tempo and valence?' This is your chance to dive deep into the statistics behind your favorite songs. Enjoy!
 
 This app is essentially an exploratory data analytics dashboard, where you can learn about important relationships between numerical and categorical variables. Here, we explore a dataset of over 100,000 songs on spotify. Check out this user-interactive platform and generate visualizations yourself!
@@ -31,7 +31,7 @@ This dataset features over 100,000 songs, each of which have the following featu
 - Time signature
 - Track genre
 
-### Setup and Run Instructions: 
+### How to Run Locally: 
 There are a few required libraries for this app in order to run the necessary calculations. They are listed in the requirements file within the portfolio, and include:
 
 - Streamlit 1.63.0
