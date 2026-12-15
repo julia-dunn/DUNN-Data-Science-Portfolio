@@ -86,6 +86,8 @@ Hierarchical clustering uncovers multi-leveled structure in unlabeled data. Unli
 - Number of clusters for AgglomerativeClustering
 - 
 #### Metrics and Visualizations
+![hierarchical_clusers](reference_photos/hierarchical_clusters.png)
+![hierarchical_sil](reference_photos/hierarchical_sil.png)
 
 ## References
 - https://stats.stackexchange.com/questions/195446/choosing-the-right-linkage-method-for-hierarchical-clustering
